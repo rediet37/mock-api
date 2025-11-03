@@ -1,21 +1,38 @@
 {
-  "available-range": {
-    "start": "2010-01-01",
-    "end": "2020-12-31"
+  "rainfall": {
+    "available-range": {
+      "start": "2010-01-01",
+      "end": "2020-12-31"
+    },
+    "monthly-raster-image": {
+      "image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+      "bounds": [[3.0, 33.0], [15.0, 48.0]],
+      "legend": { "min": 5.0, "max": 95.0, "unit": "mm" }
+    },
+    "monthly-timeseries": {
+      "data": [45, 55, 30, 60, 48, 51, 62, 25, 33, 41, 58],
+      "period": [2010, 2020]
+    },
+    "climatology": {
+      "value": 47.5, "unit": "mm", "period": [2010, 2020], "description": "Mock long-term average rainfall."
+    }
   },
-  "rainfall-monthly-raster-image": {
-    "image": "data:image/png;base64,...",
-    "bounds": [[3.0, 33.0], [15.0, 48.0]],
-    "legend": { "min": 5.0, "max": 95.0, "unit": "mm" }
-  },
-  "rainfall-monthly-timeseries": {
-    "data": [45, 55, 30, 60, 48, 51, 62, 25, 33, 41, 58],
-    "period": [2010, 2020]
-  },
-  "rainfall-climatology": {
-    "value": 47.5,
-    "unit": "mm",
-    "period": [2010, 2020],
-    "description": "Mock long-term average rainfall."
+  "temperature": {
+    "available-range": {
+      "start": "2011-01-01",
+      "end": "2021-12-31"
+    },
+    "monthly-raster-image": {
+      "image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/wcAAwAB/epv2AAAAABJRU5ErkJggg==",
+      "bounds": [[3.0, 33.0], [15.0, 48.0]],
+      "legend": { "min": 15.0, "max": 35.0, "unit": "°C" }
+    },
+    "monthly-timeseries": {
+      "data": [22, 24, 25, 28, 30, 29, 27, 26, 25, 23, 21],
+      "period": [2011, 2021]
+    },
+    "climatology": {
+      "value": 25.8, "unit": "°C", "period": [2011, 2021], "description": "Mock long-term average temperature."
+    }
   }
 }
