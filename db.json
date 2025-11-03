@@ -1,0 +1,21 @@
+{
+  "available-range": {
+    "start": "2010-01-01",
+    "end": "2020-12-31"
+  },
+  "rainfall-monthly-raster-image": {
+    "image": "data:image/png;base64,...",
+    "bounds": [[3.0, 33.0], [15.0, 48.0]],
+    "legend": { "min": 5.0, "max": 95.0, "unit": "mm" }
+  },
+  "rainfall-monthly-timeseries": {
+    "data": [45, 55, 30, 60, 48, 51, 62, 25, 33, 41, 58],
+    "period": [2010, 2020]
+  },
+  "rainfall-climatology": {
+    "value": 47.5,
+    "unit": "mm",
+    "period": [2010, 2020],
+    "description": "Mock long-term average rainfall."
+  }
+}
